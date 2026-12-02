@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ImaginationCraft</title><link rel="stylesheet" href="style.css"></head><body>
+<header><h1>ImaginationCraft</h1><p>Bikin texture pack, addon pedang & skin Minecraft</p></header>
+<nav><button data-t="ai" class="on">🤖 AI</button><button data-t="tp">Texture Pack</button><button data-t="ad">Addon Pedang</button><button data-t="sk">Skin</button></nav>
+<main>
+<section id="ai" class="on"><h2>AI ImaginationCraft</h2><div id="log"></div>
+<div class="row"><input id="q" placeholder="cth: buatin pedang api nama Blaze kekuatan 5000"><button id="send">Kirim</button></div></section>
+
+<section id="tp"><h2>Texture Pack</h2>
+<label>Nama texture pack<input id="tpName" placeholder="Nama texture pack"></label>
+<label>Deskripsi<input id="tpDesc" placeholder="Deskripsi singkat"></label>
+<label>Warna tema<input id="tpColor" type="color" value="#4aa3ff"></label>
+<label>Versi<select id="tpFmt"><option value="bedrock">Bedrock (.mcpack)</option><option value="java">Java (.zip)</option></select></label>
+<label>Profil texture pack (gambar)<input id="tpIcon" type="file" accept="image/*"></label>
+<button class="go" id="goTP">⬇ Download Texture Pack</button></section>
+
+<section id="ad"><h2>Addon Pedang</h2>
+<label>Nama addon<input id="adName" placeholder="Nama addon / pedang"></label>
+<label>Deskripsi<input id="adDesc" placeholder="Deskripsi singkat"></label>
+<label>Kekuatan pedang (1 - 9999999)<input id="adPower" type="number" min="1" max="9999999" value="100"></label>
+<div class="row"><button data-p="10">10</button><button data-p="999">999</button><button data-p="99999">99.999</button><button data-p="9999999">MAX</button></div>
+<label>Warna pedang<input id="adColor" type="color" value="#5ec8ff"></label>
+<label>Profil addon (gambar)<input id="adIcon" type="file" accept="image/*"></label>
+<canvas id="swPv" width="16" height="16"></canvas>
+<button class="go" id="goAD">⬇ Download Addon (.mcaddon)</button></section>
+
+<section id="sk"><h2>Skin Minecraft</h2>
+<label>Nama skin<input id="skName" placeholder="Nama skin"></label>
+<div class="grid"><label>Rambut<input id="skHair" type="color" value="#3b2a1a"></label><label>Kulit<input id="skSkin" type="color" value="#e0ac84"></label>
+<label>Baju<input id="skShirt" type="color" value="#2f9bd6"></label><label>Celana<input id="skPants" type="color" value="#3a3a8c"></label><label>Sepatu<input id="skShoe" type="color" value="#444444"></label></div>
+<canvas id="skPv" width="16" height="32"></canvas>
+<button class="go" id="goSK">⬇ Download Skin (.png)</button></section>
+</main><footer>ImaginationCraft • bukan produk resmi Mojang/Microsoft</footer>
+<script src="app.js"></script></body></html>
